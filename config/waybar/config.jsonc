@@ -5,6 +5,7 @@
   "spacing": 4,
   "modules-left": [
     "hyprland/workspaces",
+    "custom/split",
     "wlr/taskbar"
   ],
   "modules-center": [
@@ -30,6 +31,12 @@
     "on-click": "activate",
     "on-scroll-up": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"+1\" })'",
     "on-scroll-down": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"-1\" })'"
+  },
+  "custom/split": {
+    "exec": "$HOME/.config/waybar/scripts/split-indicator.py watch",
+    "on-click": "$HOME/.config/waybar/scripts/split-indicator.py cycle",
+    "return-type": "json",
+    "tooltip": true
   },
   "hyprland/window": {
     "max-length": 128

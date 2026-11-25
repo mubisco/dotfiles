@@ -190,6 +190,7 @@ hl.bind(mainMod .. " + CTRL + K",  hl.dsp.window.resize({ x = 0, y = -30, relati
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + CTRL + F",  hl.dsp.window.pin())
 hl.bind(mainMod .. " + V",         hl.dsp.layout("togglesplit"))
+hl.bind(mainMod .. " + CTRL + V",  hl.dsp.exec_cmd("~/.config/waybar/scripts/split-indicator.py cycle"))
 
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up" }))

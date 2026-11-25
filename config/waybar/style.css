@@ -32,6 +32,18 @@ window#waybar {
 #taskbar button.active {
     background-image: linear-gradient(0deg, @selection, @background-darker);
 }
+#custom-split {
+    padding: 0 8px;
+    background: @background;
+    color: @foreground;
+}
+#custom-split.preselect {
+    color: @purple;
+}
+#custom-split.hidden {
+    padding: 0;
+    background: transparent;
+}
 #clock {
     padding: 0 4px;
     background: @background;
