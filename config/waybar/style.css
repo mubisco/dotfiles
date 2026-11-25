@@ -44,13 +44,23 @@ window#waybar {
 #mpris.paused {
     color: @comment;
 }
-#temperature,
+#custom-temp-cpu,
+#custom-temp-gpu,
 #memory {
     padding: 0 6px;
     background: @background;
     color: @foreground;
 }
-#temperature.critical {
+#custom-temp-cpu.warm,
+#custom-temp-gpu.warm {
+    color: @yellow;
+}
+#custom-temp-cpu.high,
+#custom-temp-gpu.high {
+    color: @orange;
+}
+#custom-temp-cpu.critical,
+#custom-temp-gpu.critical {
     color: @red;
 }
 #custom-power {

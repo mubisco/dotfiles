@@ -13,8 +13,8 @@
   "modules-right": [
     "mpris",
     "tray",
-    "temperature#cpu",
-    "temperature#gpu",
+    "custom/temp-cpu",
+    "custom/temp-gpu",
     "memory",
     "clock",
     "custom/power"
@@ -62,17 +62,17 @@
   "tray": {
     "spacing": 4
   },
-  "temperature#cpu": {
-    "hwmon-path": "/sys/class/hwmon/hwmon3/temp1_input",
-    "critical-threshold": 80,
-    "format": " {temperatureC}°C",
-    "tooltip-format": "CPU: {temperatureC}°C"
+  "custom/temp-cpu": {
+    "exec": "$HOME/.config/waybar/scripts/temp.sh cpu",
+    "return-type": "json",
+    "interval": 5,
+    "tooltip": true
   },
-  "temperature#gpu": {
-    "hwmon-path": "/sys/class/hwmon/hwmon2/temp1_input",
-    "critical-threshold": 85,
-    "format": "󰢮 {temperatureC}°C",
-    "tooltip-format": "GPU: {temperatureC}°C"
+  "custom/temp-gpu": {
+    "exec": "$HOME/.config/waybar/scripts/temp.sh gpu",
+    "return-type": "json",
+    "interval": 5,
+    "tooltip": true
   },
   "memory": {
     "interval": 5,
