@@ -221,7 +221,7 @@ hl.bind(mainMod .. " + ALT + CTRL + SPACE", hl.dsp.exec_cmd('[ -x "' .. rofiThem
 
 hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd("vlc"))
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("reaper"))
-hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("high tide"))
+hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("tidal-hifi"))
 hl.bind(mainMod .. " + SHIFT + O", hl.dsp.exec_cmd("okular"))
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("helium-browser"))
 hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd(fileManager))
