@@ -53,3 +53,32 @@ window#waybar {
 #temperature.critical {
     color: @red;
 }
+#custom-power {
+    padding: 0 10px;
+    background: @background;
+    color: @foreground;
+}
+#custom-power:hover {
+    background-image: linear-gradient(0deg, @selection, @background-darker);
+    color: @red;
+}
+menu {
+    background: @background-darker;
+    border: 1px solid @selection;
+    color: @foreground;
+    padding: 4px 0;
+}
+menuitem {
+    padding: 6px 14px;
+    background: transparent;
+    color: @foreground;
+}
+menuitem:hover {
+    background: @selection;
+}
+menuitem.lock:hover {
+    color: @cyan;
+}
+menuitem.shutdown:hover {
+    color: @red;
+}
