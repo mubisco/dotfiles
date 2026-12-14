@@ -15,7 +15,6 @@ return {
             "intelephense",
             "jsonls",
             "lua_ls",
-            "omnisharp",
             "phpactor",
             "rust_analyzer",
             "sqlls",
@@ -32,7 +31,6 @@ return {
     },
     config = function()
       local handlers = require("user.lsp.handlers")
-      local capabilities = require("cmp_nvim_lsp").default_capabilities()
 
       handlers.setup()
 
@@ -92,19 +90,6 @@ return {
             },
             telemetry = { enable = false },
           },
-        },
-      }
-
-      -- Omnisharp
-      servers.omnisharp = {
-        cmd = { "omnisharp" },
-        capabilities = capabilities,
-        enable_roslyn_analyzers = true,
-        organize_imports_on_format = true,
-        enable_import_completion = true,
-        root_dir = vim.fs.dirname(vim.fs.find({ "*.sln", "*.csproj" }, { upward = true })[1]),
-        handlers = {
-          ["textDocument/definition"] = require("omnisharp_extended").handler,
         },
       }
 
