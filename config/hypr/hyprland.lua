@@ -116,11 +116,6 @@ hl.config({
         preserve_split = true,
     },
 
-    -- See https://wiki.hypr.land/Configuring/Layouts/Master-Layout/ for more
-    master = {
-        new_status = "master",
-    },
-
     -- See https://wiki.hypr.land/Configuring/Basics/Variables/#misc
     misc = {
         force_default_wallpaper = -1,    -- Set to 0 or 1 to disable the anime mascot wallpapers
@@ -191,14 +186,13 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + CTRL + F",  hl.dsp.window.pin())
 hl.bind(mainMod .. " + V",         hl.dsp.layout("togglesplit"))
 hl.bind(mainMod .. " + CTRL + V",  hl.dsp.exec_cmd("~/.config/waybar/scripts/split-indicator.py cycle"))
+hl.bind(mainMod .. " + CTRL + E",  hl.dsp.exec_cmd("~/.config/hypr/scripts/dwindle-columns.py even"))
+hl.bind(mainMod .. " + CTRL + C",  hl.dsp.exec_cmd("~/.config/hypr/scripts/dwindle-columns.py ratios 25 50 25"))
 
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down" }))
 hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up" }))
 hl.bind(mainMod .. " + SHIFT + H", hl.dsp.window.move({ direction = "left" }))
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ direction = "right" }))
-
-hl.bind(mainMod .. " + ALT + h",   hl.dsp.window.move({ monitor = "-1" }))
-hl.bind(mainMod .. " + ALT + l",   hl.dsp.window.move({ monitor = "+1" }))
 
 -- Cycle through workspaces
 hl.bind(mainMod .. " + TAB",       hl.dsp.focus({ workspace = "e+1" }))
